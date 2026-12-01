@@ -3,7 +3,7 @@ USE centromedico;
 
 DROP TABLE IF EXISTS `citas`;
 CREATE TABLE `citas` (
-  `idcita` int(11) NOT NULL,
+  `idcita` int(11) NOT NULL AUTO_INCREMENT,
   `citfecha` date NOT NULL,
   `cithora` time NOT NULL,
   `citPaciente` int(11) NOT NULL,
@@ -77,7 +77,3 @@ CREATE TABLE `usuarios` (
 
 INSERT INTO `usuarios` (`id`,`usuario`,`pass`,`nombres`,`apellidos`,`Roll`) VALUES 
  (1,'admin','d404559f602eab6fd602ac7680dacbfaadd13630335e951f097af3900e9de176b6db28512f2e000b9d04fba5133e8b1c6e8df59db3a8ab9d60be4b97cc9e81db','Elvis','Mancilla','admin');
-
-ALTER TABLE `citas`
-  MODIFY `idcita` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
-COMMIT;
